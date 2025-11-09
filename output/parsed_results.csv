@@ -1,0 +1,6 @@
+cardholder_name,due_date,file,issuer,last4,statement_period,total_due
+Rohit Basak,15 Nov 2024,AMEX_sample.pdf,AMEX,,01 Oct 2024 - 31 Oct 2024,
+Rohit Basak,20 Nov 2024,AXIS_sample.pdf,AXIS,,05 Oct 2024 - 04 Nov 2024,
+Rohit Basak,15 Nov 2024,HDFC_sample.pdf,HDFC,,01 Oct 2024 - 31 Oct 2024,
+Rohit Basak,16 Nov 2024,ICICI_sample.pdf,ICICI,,01 Oct 2024 - 31 Oct 2024,
+Rohit Basak,17 Nov 2024,SBI_sample.pdf,SBI,,02 Oct 2024 - 01 Nov 2024,
